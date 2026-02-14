@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Bakso Wonogiri</title>
+
+<style>
+/* ===== STYLE GLOBAL ===== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f5e6c8;
+    color: #3e2723;
+}
+
+/* ===== NAVBAR ===== */
+header {
+    background-color: #5d4037;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 5px solid #d7ccc8;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background: url("https://images.unsplash.com/photo-1604908176997-4317f7858d41") center/cover;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    background-color: rgba(62, 39, 35, 0.7);
+    padding: 25px;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.hero-text h2 {
+    margin: 0;
+}
+
+/* ===== SECTION MENU ===== */
+.menu {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 25px;
+}
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-card {
+    background-color: #fff3e0;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: scale(1.05);
+}
+
+.menu-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    margin: 10px 0;
+}
+
+.price {
+    color: #bf360c;
+    font-weight: bold;
+}
+
+/* ===== SECTION TENTANG ===== */
+.tentang {
+    background-color: #d7ccc8;
+    padding: 40px;
+    text-align: center;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #5d4037;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🍜 Warung Bakso Wonogiri</h1>
+    <p>Roso Jawa, Nglegakke Ati</p>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>Bakso Asli Wonogiri</h2>
+        <p>Resep Turun Temurun Khas Jawa</p>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu">
+    <h2>Daftar Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1612927601601-6638404737ce">
+            <h3>Bakso Urat</h3>
+            <p>Bakso urat kenyal dengan kuah kaldu gurih.</p>
+            <p class="price">Rp 15.000</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec">
+            <h3>Bakso Jumbo</h3>
+            <p>Bakso ukuran besar isi daging melimpah.</p>
+            <p class="price">Rp 20.000</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246">
+            <h3>Mie Ayam Bakso</h3>
+            <p>Mie ayam khas Jawa dengan bakso gurih.</p>
+            <p class="price">Rp 18.000</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TENTANG -->
+<section class="tentang">
+    <h2>Tentang Kami</h2>
+    <p>
+        Warung Bakso Wonogiri menghadirkan cita rasa bakso khas Jawa 
+        dengan resep tradisional yang sudah diwariskan turun-temurun. 
+        Kami mengutamakan kualitas bahan dan kehangatan pelayanan khas wong Jawa.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>📍 Wonogiri Rasa Jawa | ☎ 0812-xxxx-xxxx</p>
+    <p>© 2026 Warung Bakso Wonogiri</p>
+</footer>
+
+</body>
+</html>
